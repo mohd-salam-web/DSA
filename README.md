@@ -33,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mohd-salam-web/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+## Math
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/mohd-salam-web/DSA/tree/master/0060-permutation-sequence) |
+## Recursion
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/mohd-salam-web/DSA/tree/master/0060-permutation-sequence) |
 <!---LeetCode Topics End-->
